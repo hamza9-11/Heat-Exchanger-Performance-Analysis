@@ -1,0 +1,9 @@
+# Python and Jupyter cache
+__pycache__/
+.ipynb_checkpoints/
+# Saved models (can be rebuilt from the notebook)
+*.pkl
+*.joblib
+# System files
+.DS_Store
+Thumbs.db
